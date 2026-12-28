@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+# raw data is not committed (see README)
+computers_train_xlarge.json
+computers_gs.json

@@ -1,0 +1,9 @@
+model,accuracy,precision_match,recall_match,f1_match,pr_auc,roc_auc
+LogReg (baseline),0.852,0.713,0.763,0.738,0.823,0.92
+LogReg + class weights,0.775,0.553,0.927,0.692,0.799,0.912
+LogReg + SMOTE,0.777,0.555,0.927,0.694,0.802,0.914
+RandomForest (baseline),0.924,0.858,0.863,0.86,0.923,0.964
+RandomForest + class weights,0.922,0.864,0.847,0.855,0.924,0.963
+RandomForest + SMOTE,0.899,0.757,0.927,0.834,0.926,0.967
+HistGradientBoosting + class weights,0.85,0.66,0.927,0.771,0.893,0.956
+RandomForest + class weights @ threshold 0.38,0.914,0.806,0.9,0.85,0.924,0.963
